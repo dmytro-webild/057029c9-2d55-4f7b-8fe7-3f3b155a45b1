@@ -19,7 +19,7 @@ export default function HomePage() {
       <div id="home" data-webild-section="HeroCardHand" data-webild-section-id="HeroCardHand-1" data-section="home" data-scene>
         <HeroCardHand
           introDelay={0.25}
-          logoSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742899-y6ri6yir.png"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796740461033-z10gncyd.png"
           availability="Amsterdam • Runway & Editorial"
           titleQuiet="We notice the"
           title="details."
@@ -36,7 +36,7 @@ export default function HomePage() {
           }}
           images={[
             {
-              src: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742899-y6ri6yir.png",
+              src: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796740461033-z10gncyd.png",
               alt: "NANO logo mark card - Detail Study symbol"
             },
             {
@@ -64,7 +64,7 @@ export default function HomePage() {
           imageAlt="Raya Hassan - Founder & Agency Director"
           name="Raya Hassan"
           role="Founder & Agency Director"
-          signatureSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742899-y6ri6yir.png"
+          signatureSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796740461033-z10gncyd.png"
           signatureAlt="NANO Identity Ring Mark"
           socials={[
             {
@@ -76,7 +76,7 @@ export default function HomePage() {
               href: "mailto:rayabusinessonly@gmail.com"
             },
             {
-              text: "Keizersgracht 421, Amsterdam",
+              text: "Amsterdam",
               href: "#contact-booking-card"
             }
           ]}
@@ -332,7 +332,7 @@ export default function HomePage() {
           errorText="Unable to send. Please retry."
           cardQuiet="Agency Founder"
           cardTitle="Raya Hassan — NANO"
-          cardDescription="Keizersgracht 421, Amsterdam. Email: rayabusinessonly@gmail.com | Instagram: @nanomodelagency"
+          cardDescription="Amsterdam. Email: rayabusinessonly@gmail.com | Instagram: @nanomodelagency"
           imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg?_wi=2"
           imageAlt="Raya Hassan - NANO Founder & Agency Director"
           cta={{

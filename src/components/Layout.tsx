@@ -8,7 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarPillCollapse
           brand="NANO"
-          avatarSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742899-y6ri6yir.png"
+          avatarSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796740461033-z10gncyd.png"
           navItems={[
             {
               name: "About",
@@ -43,7 +43,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterCycleWordmark
           brand="NANO"
-          logoSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742899-y6ri6yir.png"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796740461033-z10gncyd.png"
           titleLead="We notice the"
           cycleWords={[
             "details.",
@@ -63,9 +63,9 @@ export default function Layout() {
               href: "mailto:rayabusinessonly@gmail.com"
             },
             {
-              label: "Studio Address",
-              text: "Keizersgracht 421, Amsterdam, Netherlands",
-              href: "https://maps.google.com/?q=Keizersgracht+421+Amsterdam"
+              label: "Location",
+              text: "Amsterdam",
+              href: "https://maps.google.com/?q=Amsterdam"
             }
           ]}
           socials={[
