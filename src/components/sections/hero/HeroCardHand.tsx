@@ -32,6 +32,7 @@ type HandImage = { src: string; alt?: string };
 type Button = { text: string; href: string };
 
 type HeroCardHandProps = {
+  logoSrc?: string;
   availability?: string;
   titleQuiet?: string;
   title: string;
@@ -46,6 +47,7 @@ type HeroCardHandProps = {
 };
 
 const HeroCardHand = ({
+  logoSrc,
   availability,
   titleQuiet,
   title,
@@ -83,15 +85,19 @@ const HeroCardHand = ({
       <div className="mx-auto grid w-[var(--container)] grid-cols-1 items-center gap-[clamp(3rem,6vw,4rem)] lg:grid-cols-[1.15fr_1fr] lg:gap-[clamp(1rem,2vw,2rem)]">
         <div className="flex min-w-0 flex-col items-start">
           {availability && (
-            <motion.div {...fade(0.4)} data-hero-pill className="mb-[clamp(1.25rem,2vw,1.75rem)] inline-flex max-w-full items-center gap-2 rounded-full border border-border bg-card py-1.5 pl-2.5 pr-3">
-              <div aria-hidden="true" className="relative size-2 shrink-0">
-                <motion.div
-                  animate={reduce ? undefined : { transform: ["scale(1)", "scale(2.4)"], opacity: [0.45, 0] }}
-                  transition={{ duration: 2.2, ease: [0, 0, 0.2, 1], repeat: Infinity }}
-                  className="absolute inset-0 rounded-full bg-accent"
-                />
-                <div className="absolute inset-0 rounded-full bg-accent" />
-              </div>
+            <motion.div {...fade(0.4)} data-hero-pill className="mb-[clamp(1.25rem,2vw,1.75rem)] inline-flex max-w-full items-center gap-2.5 rounded-full border border-border bg-card py-1.5 pl-3 pr-3.5">
+              {logoSrc ? (
+                <img src={logoSrc} alt="NANO Logo" className="h-5 w-auto shrink-0 object-contain" />
+              ) : (
+                <div aria-hidden="true" className="relative size-2 shrink-0">
+                  <motion.div
+                    animate={reduce ? undefined : { transform: ["scale(1)", "scale(2.4)"], opacity: [0.45, 0] }}
+                    transition={{ duration: 2.2, ease: [0, 0, 0.2, 1], repeat: Infinity }}
+                    className="absolute inset-0 rounded-full bg-accent"
+                  />
+                  <div className="absolute inset-0 rounded-full bg-accent" />
+                </div>
+              )}
               <p className="truncate text-[length:var(--text-label)] font-semibold leading-[1.12]">{availability}</p>
             </motion.div>
           )}

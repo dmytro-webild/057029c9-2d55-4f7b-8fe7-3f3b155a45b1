@@ -43,6 +43,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterCycleWordmark
           brand="NANO"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742899-y6ri6yir.png"
           titleLead="We notice the"
           cycleWords={[
             "details.",

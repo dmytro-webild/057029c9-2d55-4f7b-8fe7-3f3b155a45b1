@@ -73,9 +73,9 @@ const NavbarPillCollapse = ({ brand, avatarSrc, navItems, cta, menuText = "Open 
               glass ? "bg-[color-mix(in_srgb,var(--background)_55%,transparent)] backdrop-blur-md" : "bg-background",
             )}
           >
-            <motion.a layout={!reduce ? "position" : false} transition={NAV_SPRING} href="#" aria-label={brand} className="flex min-w-0 items-center gap-2.5 pl-0.5 pr-1 text-foreground">
-              {avatarSrc && <img src={avatarSrc} alt="" decoding="async" className="size-8 shrink-0 rounded-full object-cover" />}
-              <p className="truncate text-[length:var(--text-small)] font-semibold leading-[1.12] tracking-[-0.02em]">{brand}</p>
+            <motion.a layout={!reduce ? "position" : false} transition={NAV_SPRING} href="#" aria-label={brand} className="flex min-w-0 items-center gap-2 pl-1 pr-1.5 text-foreground">
+              {avatarSrc && <img src={avatarSrc} alt={`${brand} logo`} decoding="async" className="h-6 w-auto shrink-0 object-contain" />}
+              <p className="truncate text-[length:var(--text-small)] font-semibold leading-[1.12] tracking-[0.08em] uppercase">{brand}</p>
             </motion.a>
 
             {expanded ? (

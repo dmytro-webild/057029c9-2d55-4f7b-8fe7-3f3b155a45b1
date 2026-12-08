@@ -13,6 +13,7 @@ type Contact = { label: string; text: string; href: string };
 
 type FooterCycleWordmarkProps = {
   brand: string;
+  logoSrc?: string;
   titleLead: string;
   cycleWords: string[];
   titleQuiet?: string;
@@ -28,6 +29,7 @@ type FooterCycleWordmarkProps = {
 
 const FooterCycleWordmark = ({
   brand,
+  logoSrc,
   titleLead,
   cycleWords,
   titleQuiet,
@@ -74,6 +76,18 @@ const FooterCycleWordmark = ({
   return (
     <footer aria-label={ariaLabel ?? `${brand} footer`} className={cn("relative -mt-px overflow-hidden bg-deep pt-[var(--section-space)] text-deep-foreground", className)}>
       <div className="mx-auto w-[var(--container)]">
+        {logoSrc && (
+          <motion.div
+            initial={reduce ? false : { opacity: 0.001, y: 10 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.6, ease: EASE }}
+            className="mb-6 flex items-center gap-3"
+          >
+            <img src={logoSrc} alt={`${brand} logo mark`} className="h-7 w-auto object-contain brightness-0 invert" />
+            <span className="text-[length:var(--text-label)] font-semibold tracking-[0.15em] uppercase text-[color-mix(in_srgb,var(--deep-foreground)_70%,transparent)]">{brand}</span>
+          </motion.div>
+        )}
         <motion.h2
           aria-label={[titleLead, words[0], titleQuiet].filter(Boolean).join(" ")}
           initial={reduce ? false : { opacity: 0.001, filter: "blur(5px)", y: 10 }}
