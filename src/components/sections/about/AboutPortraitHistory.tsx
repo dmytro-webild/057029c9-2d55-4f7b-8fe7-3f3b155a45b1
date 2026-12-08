@@ -108,7 +108,7 @@ const AboutPortraitHistory = ({
                 whileInView={{ opacity: 1, filter: "blur(0px)", y: 0 }}
                 viewport={{ once: true, amount: 0.5 }}
                 transition={{ duration: base, ease, delay: 0.4 }}
-                className="h-[clamp(4rem,7vw,6rem)] w-auto max-w-[12rem] self-start object-contain"
+                className="h-[clamp(4rem,7vw,6rem)] w-auto max-w-[12rem] self-start object-contain rounded-xl overflow-hidden"
               />
             )}
           </div>

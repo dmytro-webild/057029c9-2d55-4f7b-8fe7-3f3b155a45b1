@@ -87,7 +87,7 @@ const HeroCardHand = ({
           {availability && (
             <motion.div {...fade(0.4)} data-hero-pill className="mb-[clamp(1.25rem,2vw,1.75rem)] inline-flex max-w-full items-center gap-2.5 rounded-full border border-border bg-card py-1.5 pl-3 pr-3.5">
               {logoSrc ? (
-                <img src={logoSrc} alt="NANO Logo" className="h-5 w-auto shrink-0 object-contain" />
+                <img src={logoSrc} alt="NANO Logo" className="h-5 w-auto shrink-0 object-contain rounded-md overflow-hidden" />
               ) : (
                 <div aria-hidden="true" className="relative size-2 shrink-0">
                   <motion.div

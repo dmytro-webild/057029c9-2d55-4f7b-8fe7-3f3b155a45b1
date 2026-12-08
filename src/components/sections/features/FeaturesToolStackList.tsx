@@ -52,7 +52,7 @@ const FeaturesToolStackList = ({ titleQuiet, title, toolsLabel, tools = [], item
                         )}
                       >
                         {tool.logoSrc ? (
-                          <Media src={tool.logoSrc} alt="" loading="lazy" decoding="async" className="size-[45%] object-contain" />
+                          <Media src={tool.logoSrc} alt="" loading="lazy" decoding="async" className="size-[45%] object-contain rounded-md overflow-hidden" />
                         ) : tool.icon ? (
                           <Icon name={tool.icon} aria-hidden="true" className="size-[45%]" strokeWidth={1.75} />
                         ) : (
