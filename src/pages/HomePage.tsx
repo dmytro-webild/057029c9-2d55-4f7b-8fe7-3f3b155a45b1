@@ -203,6 +203,13 @@ export default function HomePage() {
               imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-cool-man-with-sunglasses-outdoors_23-2149409739.jpg",
               imageAlt: "Medium shot cool man with sunglasses outdoors",
               href: "#contact-booking-card"
+            },
+            {
+              title: "Kane",
+              category: "Runway / 189 cm",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796747724312-jqzd55wf.jpg",
+              imageAlt: "Kane - NANO Model (189 cm)",
+              href: "#contact-booking-card"
             }
           ]}
           viewAll={{
