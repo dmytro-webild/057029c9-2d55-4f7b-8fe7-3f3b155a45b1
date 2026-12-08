@@ -74,7 +74,7 @@ const NavbarPillCollapse = ({ brand, avatarSrc, navItems, cta, menuText = "Open 
             )}
           >
             <motion.a layout={!reduce ? "position" : false} transition={NAV_SPRING} href="#" aria-label={brand} className="flex min-w-0 items-center gap-2 pl-1 pr-1.5 text-foreground">
-              {avatarSrc && <img src={avatarSrc} alt={`${brand} logo`} decoding="async" className="h-6 w-auto shrink-0 object-contain" />}
+              {avatarSrc && <img src={avatarSrc} alt={`${brand} logo`} decoding="async" className="h-6 w-auto shrink-0 object-contain rounded-md overflow-hidden" />}
               <p className="truncate text-[length:var(--text-small)] font-semibold leading-[1.12] tracking-[0.08em] uppercase">{brand}</p>
             </motion.a>
 

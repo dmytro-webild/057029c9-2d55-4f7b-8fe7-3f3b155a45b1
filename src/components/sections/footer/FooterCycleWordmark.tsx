@@ -84,7 +84,7 @@ const FooterCycleWordmark = ({
             transition={{ duration: 0.6, ease: EASE }}
             className="mb-6 flex items-center gap-3"
           >
-            <img src={logoSrc} alt={`${brand} logo mark`} className="h-7 w-auto object-contain brightness-0 invert" />
+            <img src={logoSrc} alt={`${brand} logo mark`} className="h-7 w-auto object-contain brightness-0 invert rounded-md overflow-hidden" />
             <span className="text-[length:var(--text-label)] font-semibold tracking-[0.15em] uppercase text-[color-mix(in_srgb,var(--deep-foreground)_70%,transparent)]">{brand}</span>
           </motion.div>
         )}
