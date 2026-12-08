@@ -1,5 +1,6 @@
 import HeroCardHand from "@/components/sections/hero/HeroCardHand";
 import AboutPortraitHistory from "@/components/sections/about/AboutPortraitHistory";
+import SignatureMethodDetailStudy from "@/components/sections/signature/SignatureMethodDetailStudy";
 import GalleryCardHandGrid from "@/components/sections/gallery/GalleryCardHandGrid";
 import PricingTiltedCard from "@/components/sections/pricing/PricingTiltedCard";
 import FeaturesToolStackList from "@/components/sections/features/FeaturesToolStackList";
@@ -14,75 +15,155 @@ export default function HomePage() {
         role="Editorial Model Agency"
       />
 
+      {/* Block: Hero */}
       <div id="home" data-webild-section="HeroCardHand" data-webild-section-id="HeroCardHand-1" data-section="home" data-scene>
         <HeroCardHand
           introDelay={0.25}
-          availability="Amsterdam Model Agency"
-          titleQuiet="We notice"
-          title="the details."
-          descriptionLead="Editorial fashion agency in Amsterdam."
-          description="Focusing on distinctive talent and transparent representation for runway and editorial clients worldwide."
+          availability="Amsterdam • Runway & Editorial"
+          titleQuiet="The agency that casts"
+          title="by the detail."
+          descriptionLead="NANO discovers beauty at a microscopic level."
+          description="Bringing subtle features into focus and magnifying them beyond what the naked eye first sees. Operating from Amsterdam for global fashion clients."
           primaryButton={{
             text: "Apply to agency",
             href: "#services",
-            avatarSrc: "https://img.b2bpic.net/free-photo/beauty-young-woman-wears-white-shirt-portrait_633478-1300.jpg"
+            avatarSrc: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg"
+          }}
+          secondaryButton={{
+            text: "Signature Method",
+            href: "#signature-method"
           }}
           images={[
             {
-              src: "https://img.b2bpic.net/free-photo/natural-abstract-shadows_23-2149054742.jpg",
-              alt: "minimalist abstract architectural line background"
+              src: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742899-y6ri6yir.png",
+              alt: "NANO logo mark card - Detail Study symbol"
             },
             {
-              src: "https://img.b2bpic.net/free-photo/white-abstract-architectural-detail-against-blue-sky_23-2148139871.jpg",
-              alt: "white architectural arches against blue sky"
-            },
-            {
-              src: "https://img.b2bpic.net/free-photo/side-view-male-performer-suit-sneakers-posing-while-holding-blazer-open_23-2148418018.jpg",
-              alt: "Side view of male performer in suit and sneakers posing while holding blazer open"
+              src: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg",
+              alt: "Raya Hassan - NANO Founder & Visual Reference"
             },
             {
               src: "https://img.b2bpic.net/free-photo/high-fashion-look-glamor-closeup-portrait-beautiful-sexy-stylish-brunette-caucasian-young-woman-model-with-bright-makeup_158538-2907.jpg",
-              alt: "High fashion look.glamor closeup portrait of beautiful sexy stylish brunette Caucasian young woman model with bright makeup"
+              alt: "High fashion editorial portrait"
+            },
+            {
+              src: "https://img.b2bpic.net/free-photo/natural-abstract-shadows_23-2149054742.jpg",
+              alt: "Minimalist abstract architectural detail"
             }
           ]}
         />
       </div>
 
+      {/* Block: About */}
       <div id="about" data-webild-section="AboutPortraitHistory" data-webild-section-id="AboutPortraitHistory-1" data-section="about">
         <AboutPortraitHistory
-          titleQuiet="Focused on"
-          title="unspoken details."
-          imageSrc="https://img.b2bpic.net/free-photo/portrait-beautiful-woman-posing-with-blue-jacket_23-2149020769.jpg"
-          imageAlt="Portrait of beautiful woman posing with a blue jacket"
-          name="Leah Okafor"
-          role="Founder & Director"
+          titleQuiet="Discovering beauty at a"
+          title="microscopic level."
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg"
+          imageAlt="Raya Hassan - Founder & Agency Director"
+          name="Raya Hassan"
+          role="Founder & Agency Director"
+          signatureSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742899-y6ri6yir.png"
+          signatureAlt="NANO Identity Ring Mark"
           socials={[
             {
-              text: "Instagram",
+              text: "@nanomodelagency",
               href: "https://instagram.com/nanomodelagency"
             },
             {
-              text: "Email",
+              text: "rayabusinessonly@gmail.com",
               href: "mailto:rayabusinessonly@gmail.com"
+            },
+            {
+              text: "Keizersgracht 421, Amsterdam",
+              href: "#contact-booking-card"
             }
           ]}
           paragraphs={[
             {
-              lead: "We notice the subtle traits.",
-              text: "NANO brings focus to individual traits that make a model memorable on runway and editorial layouts."
+              lead: "Microscopic detail discovery.",
+              text: "Nano is about discovering beauty at a microscopic level: the subtle details that make each model distinctive, even when they are difficult to name. It brings those details into focus and magnifies them beyond what the naked eye first sees, revealing qualities that models may not yet recognise in themselves."
             },
             {
-              lead: "Raw, quiet confidence over hype.",
-              text: "We avoid empty promises and focus on transparent communication and long-term relationships with clients."
+              lead: "Unexplained attraction.",
+              text: "Nano is drawn to the excitement of seeing someone whose beauty captures attention before it can be explained. Rather than reducing that feeling to a fixed standard, the agency explores the features, expressions and presence that make it memorable."
             },
             {
-              lead: "Based in Amsterdam.",
-              text: "Operating from Keizersgracht, we connect distinctive editorial talent with global fashion houses."
+              lead: "High-fashion & editorial narrative.",
+              text: "Nano envisions working across high-fashion runway shows and editorial photography, where a model’s presence becomes part of a larger visual story. Its creative direction moves in both directions: translating the feeling of attraction into a narrative, and using a narrative to reveal a model’s distinctive appeal."
+            },
+            {
+              lead: "Casting by character & tension.",
+              text: "Casting is central to this process. Each model is chosen not only for individual beauty, but also for the character and feeling they bring to an image or a runway. Nano is interested in both an elusive, otherworldly beauty that is difficult to explain and a more conventional beauty whose appeal is immediately recognisable. Both can become powerful starting points for storytelling and deep aesthetic portrayal."
             }
           ]}
         />
       </div>
 
+      {/* Block: Signature Method Detail Study */}
+      <div id="signature-method" data-webild-section="SignatureMethodDetailStudy" data-webild-section-id="SignatureMethodDetailStudy-1" data-section="signature-method">
+        <SignatureMethodDetailStudy
+          titleQuiet="Signature Method"
+          title="The Detail Study"
+          subtitleLead="Magnifying small details."
+          subtitle="Our casting and creative direction process explores the productive tension between extreme conventionality and subtle deviation."
+          steps={[
+            {
+              step: "01",
+              title: "Detail Micro-Study",
+              lead: "Microscopic Observation.",
+              description: "Isolating and magnifying unrepeatable facial structure, subtle expressions, and presence that standard casting metrics miss.",
+              icon: "Search",
+              tag: "Discovery"
+            },
+            {
+              step: "02",
+              title: "Casting Tension",
+              lead: "Conventionality & Deviation.",
+              description: "Balancing immediately recognisable elegance with elusive, otherworldly features to build compelling visual narratives.",
+              icon: "Sliders",
+              tag: "Equilibrium"
+            },
+            {
+              step: "03",
+              title: "Bi-Directional Direction",
+              lead: "Narrative Translation.",
+              description: "Translating visceral attraction into high-fashion storytelling, while leveraging editorial concepts to illuminate a model's intrinsic traits.",
+              icon: "Sparkles",
+              tag: "Creative"
+            },
+            {
+              step: "04",
+              title: "Runway & Editorial",
+              lead: "High-Fashion Storytelling.",
+              description: "Positioning talent in international runway shows, lookbooks, and high-fashion editorial spreads with global fashion houses.",
+              icon: "Layers",
+              tag: "Placement"
+            }
+          ]}
+          rulesTitle="Rules of Conventionality & Deviation"
+          rules={[
+            {
+              title: "Conventionality vs. Otherworldly Beauty",
+              text: "NANO values both immediately recognisable conventional beauty and elusive, otherworldly beauty. Either trait serves as a powerful starting point for visual storytelling."
+            },
+            {
+              title: "Character & Presence Over Fixed Standards",
+              text: "Models are chosen for the emotional character and presence they bring to an image or runway, rather than rigid dimensional templates."
+            },
+            {
+              title: "Two-Way Creative Translation",
+              text: "Creative direction translates attraction into narrative, while simultaneously using high-fashion narrative to reveal a model’s unstated appeal."
+            },
+            {
+              title: "Ethical & Transparent Roster Rules",
+              text: "Strictly 18+ adult representation with non-exclusive agreements, zero sign-up fees, and no commission deducted from model earnings."
+            }
+          ]}
+        />
+      </div>
+
+      {/* Roster & Talent */}
       <div id="work" data-webild-section="GalleryCardHandGrid" data-webild-section-id="GalleryCardHandGrid-1" data-section="work" data-scene data-gallery>
         <GalleryCardHandGrid
           titleQuiet="Selected"
@@ -138,6 +219,7 @@ export default function HomePage() {
         />
       </div>
 
+      {/* How We Work / Terms */}
       <div id="pricing" data-webild-section="PricingTiltedCard" data-webild-section-id="PricingTiltedCard-1" data-section="pricing">
         <PricingTiltedCard
           titleQuiet="Transparent terms."
@@ -188,6 +270,7 @@ export default function HomePage() {
         />
       </div>
 
+      {/* Apply / Submission Criteria */}
       <div id="services" data-webild-section="FeaturesToolStackList" data-webild-section-id="FeaturesToolStackList-1" data-section="services">
         <FeaturesToolStackList
           titleQuiet="Join our roster"
@@ -240,22 +323,28 @@ export default function HomePage() {
         />
       </div>
 
+      {/* Block: Contact Information */}
       <div id="contact-booking-card" data-webild-section="ContactBookingCard" data-webild-section-id="ContactBookingCard-1" data-section="contact-booking-card">
         <ContactBookingCard
-          title="Client and editorial booking"
+          titleQuiet="Direct Studio Contact"
+          title="Client & editorial booking"
           fields={{
             name: "Your name",
             email: "Email address",
-            message: "Inquiry details"
+            message: "Project or booking brief"
           }}
           submitText="Submit inquiry"
           successText="Thank you. We will respond promptly."
           sendingText="Sending..."
           errorText="Unable to send. Please retry."
-          cardTitle="Direct agency contacts"
+          cardQuiet="Agency Founder"
+          cardTitle="Raya Hassan — NANO"
+          cardDescription="Keizersgracht 421, Amsterdam, Netherlands. Direct email: rayabusinessonly@gmail.com | Instagram: @nanomodelagency"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg"
+          imageAlt="Raya Hassan - NANO Founder & Agency Director"
           cta={{
-            text: "Follow @nanomodelagency",
-            href: "#"
+            text: "@nanomodelagency",
+            href: "https://instagram.com/nanomodelagency"
           }}
         />
       </div>
