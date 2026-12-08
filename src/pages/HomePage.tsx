@@ -163,50 +163,8 @@ export default function HomePage() {
           title="Represented talent"
           items={[
             {
-              title: "Anya",
-              category: "Editorial / 178 cm",
-              imageSrc: "https://img.b2bpic.net/free-photo/abstract-geometric-wavy-folds-background_1048-15952.jpg",
-              imageAlt: "abstract geometric wavy folds background",
-              href: "#contact-booking-card"
-            },
-            {
-              title: "Bram",
-              category: "Runway / 188 cm",
-              imageSrc: "https://img.b2bpic.net/free-photo/senior-male-fashion-designer-trying-coat-his-customer-shop_23-2148180346.jpg",
-              imageAlt: "Senior male fashion designer trying coat over his customer in the shop",
-              href: "#contact-booking-card"
-            },
-            {
-              title: "Celine",
-              category: "Editorial / 175 cm",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-white-t-shirt-mockup_53876-102812.jpg",
-              imageAlt: "Woman in a white t-shirt mockup",
-              href: "#contact-booking-card"
-            },
-            {
-              title: "Daan",
-              category: "Runway / 185 cm",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-beautiful-asian-woman-yellow-dress-posing-outdoors-city_23-2149086941.jpg",
-              imageAlt: "Portrait of beautiful asian woman in yellow dress posing outdoors in the city",
-              href: "#contact-booking-card"
-            },
-            {
-              title: "Elena",
-              category: "Editorial / 177 cm",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-ballerina-s-dress-light-soft-loft-with-daylight_633478-1282.jpg",
-              imageAlt: "Woman in ballerina's dress in light soft loft with daylight",
-              href: "#contact-booking-card"
-            },
-            {
-              title: "Felix",
-              category: "Runway / 186 cm",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-cool-man-with-sunglasses-outdoors_23-2149409739.jpg",
-              imageAlt: "Medium shot cool man with sunglasses outdoors",
-              href: "#contact-booking-card"
-            },
-            {
               title: "Kane",
-              category: "Runway / 189 cm",
+              category: "Editorial & Runway / 189 cm",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796747724312-jqzd55wf.jpg",
               imageAlt: "Kane - NANO Model (189 cm)",
               href: "#contact-booking-card"
