@@ -59,7 +59,7 @@ export default function HomePage() {
         <AboutPortraitHistory
           titleQuiet="Discovering beauty at a"
           title="microscopic level."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg?_wi=1"
           imageAlt="Raya Hassan - Founder & Agency Director"
           name="Raya Hassan"
           role="Founder & Agency Director"
@@ -340,7 +340,7 @@ export default function HomePage() {
           cardQuiet="Agency Founder"
           cardTitle="Raya Hassan — NANO"
           cardDescription="Keizersgracht 421, Amsterdam, Netherlands. Direct email: rayabusinessonly@gmail.com | Instagram: @nanomodelagency"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg?_wi=2"
           imageAlt="Raya Hassan - NANO Founder & Agency Director"
           cta={{
             text: "@nanomodelagency",
