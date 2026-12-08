@@ -8,11 +8,15 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarPillCollapse
           brand="NANO"
-          avatarSrc="https://images.pexels.com/photos/8727530/pexels-photo-8727530.jpeg?auto=compress&w=400"
+          avatarSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742899-y6ri6yir.png"
           navItems={[
             {
               name: "About",
               href: "#about"
+            },
+            {
+              name: "Method",
+              href: "#signature-method"
             },
             {
               name: "Talent",
@@ -48,19 +52,24 @@ export default function Layout() {
           titleQuiet="that make talent distinctive."
           contacts={[
             {
+              label: "Founder & Director",
+              text: "Raya Hassan",
+              href: "mailto:rayabusinessonly@gmail.com"
+            },
+            {
               label: "Email",
               text: "rayabusinessonly@gmail.com",
               href: "mailto:rayabusinessonly@gmail.com"
             },
             {
-              label: "Studio",
-              text: "Keizersgracht 421, Amsterdam",
-              href: "#"
+              label: "Studio Address",
+              text: "Keizersgracht 421, Amsterdam, Netherlands",
+              href: "https://maps.google.com/?q=Keizersgracht+421+Amsterdam"
             }
           ]}
           socials={[
             {
-              text: "Instagram",
+              text: "@nanomodelagency",
               href: "https://instagram.com/nanomodelagency"
             }
           ]}
@@ -68,6 +77,10 @@ export default function Layout() {
             {
               text: "About",
               href: "#about"
+            },
+            {
+              text: "Signature Method",
+              href: "#signature-method"
             },
             {
               text: "Talent",
@@ -86,8 +99,8 @@ export default function Layout() {
               href: "#contact-booking-card"
             }
           ]}
-          copyright="© 2026 NANO Model Agency. KVK 42240677."
-          socialsLabel="Social"
+          copyright="© 2026 NANO Model Agency. Founded by Raya Hassan. KVK 42240677."
+          socialsLabel="Instagram"
           menuTitle="Navigation"
         />
       </footer>
