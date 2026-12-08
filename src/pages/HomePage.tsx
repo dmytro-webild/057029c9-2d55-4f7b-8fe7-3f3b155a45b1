@@ -19,11 +19,12 @@ export default function HomePage() {
       <div id="home" data-webild-section="HeroCardHand" data-webild-section-id="HeroCardHand-1" data-section="home" data-scene>
         <HeroCardHand
           introDelay={0.25}
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742899-y6ri6yir.png"
           availability="Amsterdam • Runway & Editorial"
-          titleQuiet="The agency that casts"
-          title="by the detail."
-          descriptionLead="NANO discovers beauty at a microscopic level."
-          description="Bringing subtle features into focus and magnifying them beyond what the naked eye first sees. Operating from Amsterdam for global fashion clients."
+          titleQuiet="We notice the"
+          title="details."
+          descriptionLead="Editorial & runway agency based in Amsterdam."
+          description="Magnifying the subtle features that make each talent distinctive."
           primaryButton={{
             text: "Apply to agency",
             href: "#services",
@@ -81,20 +82,12 @@ export default function HomePage() {
           ]}
           paragraphs={[
             {
-              lead: "Microscopic detail discovery.",
-              text: "Nano is about discovering beauty at a microscopic level: the subtle details that make each model distinctive, even when they are difficult to name. It brings those details into focus and magnifies them beyond what the naked eye first sees, revealing qualities that models may not yet recognise in themselves."
+              lead: "Microscopic detail.",
+              text: "NANO focuses on the subtle features that make a person distinctive — magnifying details beyond what the naked eye first sees."
             },
             {
-              lead: "Unexplained attraction.",
-              text: "Nano is drawn to the excitement of seeing someone whose beauty captures attention before it can be explained. Rather than reducing that feeling to a fixed standard, the agency explores the features, expressions and presence that make it memorable."
-            },
-            {
-              lead: "High-fashion & editorial narrative.",
-              text: "Nano envisions working across high-fashion runway shows and editorial photography, where a model’s presence becomes part of a larger visual story. Its creative direction moves in both directions: translating the feeling of attraction into a narrative, and using a narrative to reveal a model’s distinctive appeal."
-            },
-            {
-              lead: "Casting by character & tension.",
-              text: "Casting is central to this process. Each model is chosen not only for individual beauty, but also for the character and feeling they bring to an image or a runway. Nano is interested in both an elusive, otherworldly beauty that is difficult to explain and a more conventional beauty whose appeal is immediately recognisable. Both can become powerful starting points for storytelling and deep aesthetic portrayal."
+              lead: "Casting by presence.",
+              text: "We cast for runway and editorial photography, exploring the productive tension between conventional elegance and elusive, otherworldly character."
             }
           ]}
         />
@@ -105,59 +98,59 @@ export default function HomePage() {
         <SignatureMethodDetailStudy
           titleQuiet="Signature Method"
           title="The Detail Study"
-          subtitleLead="Magnifying small details."
-          subtitle="Our casting and creative direction process explores the productive tension between extreme conventionality and subtle deviation."
+          subtitleLead="Magnifying nuance."
+          subtitle="Casting at the intersection of conventional elegance and subtle deviation."
           steps={[
             {
               step: "01",
               title: "Detail Micro-Study",
-              lead: "Microscopic Observation.",
-              description: "Isolating and magnifying unrepeatable facial structure, subtle expressions, and presence that standard casting metrics miss.",
+              lead: "Microscopic observation.",
+              description: "Isolating unrepeatable facial structure, subtle expressions, and presence.",
               icon: "Search",
               tag: "Discovery"
             },
             {
               step: "02",
               title: "Casting Tension",
-              lead: "Conventionality & Deviation.",
-              description: "Balancing immediately recognisable elegance with elusive, otherworldly features to build compelling visual narratives.",
+              lead: "Elegance & deviation.",
+              description: "Balancing immediate recognisability with elusive, otherworldly traits.",
               icon: "Sliders",
               tag: "Equilibrium"
             },
             {
               step: "03",
-              title: "Bi-Directional Direction",
-              lead: "Narrative Translation.",
-              description: "Translating visceral attraction into high-fashion storytelling, while leveraging editorial concepts to illuminate a model's intrinsic traits.",
+              title: "Narrative Translation",
+              lead: "Visual storytelling.",
+              description: "Translating visceral attraction into high-fashion editorial imagery.",
               icon: "Sparkles",
               tag: "Creative"
             },
             {
               step: "04",
               title: "Runway & Editorial",
-              lead: "High-Fashion Storytelling.",
-              description: "Positioning talent in international runway shows, lookbooks, and high-fashion editorial spreads with global fashion houses.",
+              lead: "Global placement.",
+              description: "Positioning talent with international fashion houses and runway shows.",
               icon: "Layers",
               tag: "Placement"
             }
           ]}
-          rulesTitle="Rules of Conventionality & Deviation"
+          rulesTitle="Casting Principles"
           rules={[
             {
-              title: "Conventionality vs. Otherworldly Beauty",
-              text: "NANO values both immediately recognisable conventional beauty and elusive, otherworldly beauty. Either trait serves as a powerful starting point for visual storytelling."
+              title: "Conventionality & Deviation",
+              text: "NANO values both immediate conventional elegance and elusive, otherworldly traits."
             },
             {
-              title: "Character & Presence Over Fixed Standards",
-              text: "Models are chosen for the emotional character and presence they bring to an image or runway, rather than rigid dimensional templates."
+              title: "Character & Presence",
+              text: "Models are chosen for emotional presence and individual character rather than rigid templates."
             },
             {
-              title: "Two-Way Creative Translation",
-              text: "Creative direction translates attraction into narrative, while simultaneously using high-fashion narrative to reveal a model’s unstated appeal."
+              title: "Bi-Directional Direction",
+              text: "Translating attraction into narrative, while using editorial concept to reveal a model's intrinsic appeal."
             },
             {
-              title: "Ethical & Transparent Roster Rules",
-              text: "Strictly 18+ adult representation with non-exclusive agreements, zero sign-up fees, and no commission deducted from model earnings."
+              title: "Ethical Representation",
+              text: "Strictly 18+ adults only, non-exclusive agreements, zero sign-up fees, and no commission taken from models."
             }
           ]}
         />
@@ -224,20 +217,20 @@ export default function HomePage() {
         <PricingTiltedCard
           titleQuiet="Transparent terms."
           title="How we operate."
-          noteLead="No hidden model fees."
-          note="Direct client service agreements with clear terms and zero model commission."
+          noteLead="Ethical representation."
+          note="Zero model fees, zero commission, non-exclusive contracts."
           pitch={{
             badge: "Model Terms",
             quiet: "Zero fees for models,",
-            text: "full creative independence.",
+            text: "18+ adults only.",
             status: "18+ adults only",
             title: "Model agreement",
-            description: "Non-exclusive contracts with transparent conditions and zero sign-up fees or commission deductions."
+            description: "Non-exclusive contracts with zero sign-up fees or commission deductions."
           }}
           plan={{
             name: "Model representation",
-            descriptionLead: "Ethical agency practice.",
-            description: "Transparent agreements for fashion talent seeking non-exclusive editorial and runway representation.",
+            descriptionLead: "Fee-free roster.",
+            description: "Non-exclusive contracts for fashion talent seeking editorial and runway representation.",
             price: "€0",
             period: "joining fee",
             features: [
@@ -254,7 +247,7 @@ export default function HomePage() {
           }}
           altPlan={{
             name: "Client booking",
-            descriptionLead: "Editorial and runway.",
+            descriptionLead: "Runway & campaigns.",
             description: "Direct talent booking for editorial fashion campaigns, lookbooks, and runway shows.",
             features: [
               "Direct service agreements",
@@ -301,22 +294,22 @@ export default function HomePage() {
           items={[
             {
               title: "Three daylight photos",
-              description: "Submit three natural photos taken in daylight with no makeup, styling, or digital retouches.",
+              description: "Submit three natural daylight photos. No makeup, styling, or retouches.",
               icon: "Camera"
             },
             {
               title: "Short personal note",
-              description: "Include your age, height, current city, and contact info so our bookers can respond.",
+              description: "Include your age, height, current city, and contact info.",
               icon: "FileText"
             },
             {
               title: "Zero application fees",
-              description: "NANO never charges models to apply, test, or sign. Representation is always fee-free.",
+              description: "NANO never charges models to apply, test, or sign.",
               icon: "ShieldCheck"
             },
             {
               title: "Private applicant data",
-              description: "Your contact details and submission photos remain strictly confidential with our team.",
+              description: "Your details remain strictly confidential with our team.",
               icon: "Lock"
             }
           ]}
@@ -326,8 +319,8 @@ export default function HomePage() {
       {/* Block: Contact Information */}
       <div id="contact-booking-card" data-webild-section="ContactBookingCard" data-webild-section-id="ContactBookingCard-1" data-section="contact-booking-card">
         <ContactBookingCard
-          titleQuiet="Direct Studio Contact"
-          title="Client & editorial booking"
+          titleQuiet="Studio Contact"
+          title="Client & model inquiries"
           fields={{
             name: "Your name",
             email: "Email address",
@@ -339,7 +332,7 @@ export default function HomePage() {
           errorText="Unable to send. Please retry."
           cardQuiet="Agency Founder"
           cardTitle="Raya Hassan — NANO"
-          cardDescription="Keizersgracht 421, Amsterdam, Netherlands. Direct email: rayabusinessonly@gmail.com | Instagram: @nanomodelagency"
+          cardDescription="Keizersgracht 421, Amsterdam. Email: rayabusinessonly@gmail.com | Instagram: @nanomodelagency"
           imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg?_wi=2"
           imageAlt="Raya Hassan - NANO Founder & Agency Director"
           cta={{
