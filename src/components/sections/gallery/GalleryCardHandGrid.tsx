@@ -47,6 +47,8 @@ type GalleryCardHandGridProps = {
   items: GalleryItem[];
   itemLinkText?: string;
   viewAll?: { text: string; href: string };
+  emptyTitle?: string;
+  emptyDescription?: string;
   ariaLabel?: string;
   className?: string;
 };
@@ -135,7 +137,7 @@ const Card = ({ item, index, count, fly, intro, settled, smooth, geo, linkText, 
   );
 };
 
-const GalleryCardHandGrid = ({ titleQuiet, title, items, itemLinkText = "View project", viewAll, ariaLabel, className }: GalleryCardHandGridProps) => {
+const GalleryCardHandGrid = ({ titleQuiet, title, items, itemLinkText = "View project", viewAll, emptyTitle, emptyDescription, ariaLabel, className }: GalleryCardHandGridProps) => {
   const sectionRef = useRef<HTMLElement>(null);
   const cellRefs = useRef<(HTMLDivElement | null)[]>([]);
   usePreloadImages(sectionRef, "150%");
@@ -156,7 +158,13 @@ const GalleryCardHandGrid = ({ titleQuiet, title, items, itemLinkText = "View pr
 
   useEffect(() => {
     const section = sectionRef.current;
-    if (!section || reduce) return;
+    if (!section || reduce || items.length === 0) {
+      setFly(false);
+      geo.set({ top: 0, height: 1, poses: [] });
+      smooth.jump(1);
+      setSettled(true);
+      return;
+    }
     const media = window.matchMedia("(min-width: 880px)");
     const hero = Array.from(document.querySelectorAll<HTMLElement>("[data-card-hand]")).find((el) => el.compareDocumentPosition(section) & Node.DOCUMENT_POSITION_FOLLOWING);
     const slot = hero?.querySelector<HTMLElement>("[data-card-hand-slot]");
@@ -208,32 +216,49 @@ const GalleryCardHandGrid = ({ titleQuiet, title, items, itemLinkText = "View pr
   return (
     <section
       ref={sectionRef}
-      data-card-hand-grid
+      data-card-hand-grid={items.length > 0 ? "" : undefined}
       aria-label={ariaLabel ?? [titleQuiet, title].filter(Boolean).join(" ")}
       className={cn("relative overflow-x-clip border-b border-border py-[var(--section-space)] text-foreground", fly && "z-[1]", className)}
     >
       <div className="mx-auto w-[var(--container)]">
         <LaunchfolioTwoTone quiet={titleQuiet} strong={title} className="max-w-[16em] text-[length:var(--text-h2)] leading-[1]" />
 
-        <div className="mt-[clamp(2.5rem,5vw,3.75rem)] grid grid-cols-1 gap-x-[clamp(1rem,1.7vw,1.5rem)] gap-y-[clamp(2rem,3vw,2.5rem)] lg:grid-cols-2">
-          {items.map((item, index) => (
-            <Card
-              key={`${index}-${item.imageSrc}`}
-              item={item}
-              index={index}
-              count={Math.min(items.length, 4)}
-              fly={fly}
-              intro={intro}
-              settled={settled}
-              smooth={smooth}
-              geo={geo}
-              linkText={itemLinkText}
-              cellRef={(el) => {
-                cellRefs.current[index] = el;
-              }}
-            />
-          ))}
-        </div>
+        {items.length > 0 ? (
+          <div className="mt-[clamp(2.5rem,5vw,3.75rem)] grid grid-cols-1 gap-x-[clamp(1rem,1.7vw,1.5rem)] gap-y-[clamp(2rem,3vw,2.5rem)] lg:grid-cols-2">
+            {items.map((item, index) => (
+              <Card
+                key={`${index}-${item.imageSrc}`}
+                item={item}
+                index={index}
+                count={Math.min(items.length, 4)}
+                fly={fly}
+                intro={intro}
+                settled={settled}
+                smooth={smooth}
+                geo={geo}
+                linkText={itemLinkText}
+                cellRef={(el) => {
+                  cellRefs.current[index] = el;
+                }}
+              />
+            ))}
+          </div>
+        ) : (
+          (emptyTitle || emptyDescription) && (
+            <div className="kit-card mt-[clamp(2.5rem,5vw,3.75rem)] flex flex-col items-start gap-2 p-[clamp(1.75rem,3vw,2.5rem)]">
+              {emptyTitle && (
+                <h3 className="text-[length:var(--text-h3)] font-medium leading-[1.15] tracking-[var(--heading-tracking)] text-foreground">
+                  {emptyTitle}
+                </h3>
+              )}
+              {emptyDescription && (
+                <p className="max-w-[36rem] text-[length:var(--text-small)] leading-[1.6] text-muted-foreground">
+                  {emptyDescription}
+                </p>
+              )}
+            </div>
+          )
+        )}
 
         {viewAll && (
           <div className="mt-[clamp(2.5rem,5vw,3.5rem)] flex justify-center">

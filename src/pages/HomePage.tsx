@@ -28,7 +28,7 @@ export default function HomePage() {
           primaryButton={{
             text: "Apply to agency",
             href: "#services",
-            avatarSrc: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg"
+            avatarSrc: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1798505419795-ydnz3go6.jpg"
           }}
           secondaryButton={{
             text: "Signature Method",
@@ -40,7 +40,7 @@ export default function HomePage() {
               alt: "NANO logo mark card - Detail Study symbol"
             },
             {
-              src: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg",
+              src: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1798505419795-ydnz3go6.jpg",
               alt: "Raya Hassan - NANO Founder & Visual Reference"
             },
             {
@@ -60,7 +60,7 @@ export default function HomePage() {
         <AboutPortraitHistory
           titleQuiet="Discovering beauty at a"
           title="microscopic level."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg?_wi=1"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1798505419795-ydnz3go6.jpg"
           imageAlt="Raya Hassan - Founder & Agency Director"
           name="Raya Hassan"
           role="Founder & Agency Director"
@@ -161,15 +161,9 @@ export default function HomePage() {
         <GalleryCardHandGrid
           titleQuiet="Selected"
           title="Represented talent"
-          items={[
-            {
-              title: "Kane",
-              category: "Editorial & Runway / 189 cm",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796747724312-jqzd55wf.jpg",
-              imageAlt: "Kane - NANO Model (189 cm)",
-              href: "#contact-booking-card"
-            }
-          ]}
+          items={[]}
+          emptyTitle="Roster updating soon."
+          emptyDescription="New talent profiles will be published here shortly. Apply to join our roster or reach out for casting inquiries."
           viewAll={{
             text: "Request booking",
             href: "#contact-booking-card"
@@ -298,7 +292,7 @@ export default function HomePage() {
           cardQuiet="Agency Founder"
           cardTitle="Raya Hassan — NANO"
           cardDescription="Amsterdam. Email: rayabusinessonly@gmail.com | Instagram: @nanomodelagency"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1796736742898-5yt79tco.jpg?_wi=2"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NBch7RtNjYOTgmO5ZFkE8Iy88B/uploaded-1798505419795-ydnz3go6.jpg"
           imageAlt="Raya Hassan - NANO Founder & Agency Director"
           cta={{
             text: "@nanomodelagency",
